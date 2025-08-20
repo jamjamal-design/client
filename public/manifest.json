@@ -1,0 +1,26 @@
+{
+    "name": "My Bank App",
+    "short_name": "Bank App",
+    "description": "A modern and secure banking app.",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#0d6efd",
+    "icons": [
+        {
+            "src": "jamalBank.png",
+            "sizes": "64x64 32x32 24x24 16x16",
+            "type": "image/x-icon"
+        },
+        {
+            "src": "jamalBank.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "jamalBank.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
